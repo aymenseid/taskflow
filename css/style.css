@@ -354,3 +354,50 @@ button:hover {
         padding: 15px 5%;
     }
 }
+
+
+
+
+/* Dashboard task filters */
+
+.filter-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 20px 0;
+}
+
+.filter-buttons button {
+    padding: 9px 18px;
+    border: 1px solid #ddd;
+    background: white;
+    color: #333;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+.filter-buttons button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.filter-buttons button:hover {
+    background: #e8efff;
+    color: #2563eb;
+}
+
+.filter-buttons button.active:hover {
+    background: #1d4ed8;
+    color: white;
+}
+
+.filter-buttons button.active {
+    background: #2563eb;
+    color: white;
+    border-color: #2563eb;
+}
+
+.filter-buttons button:hover {
+    opacity: 0.85;
+}
