@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="dashboard">
+
+        <header class="dashboard-header">
+            <h2>TaskFlow</h2>
+            <div>
+                <span id="userName">Welcome, User</span>
+                <button id="logoutBtn">Logout</button>
+            </div>
+        </header>
+
+        <main class="dashboard-content">
+
+            <section class="welcome-section">
+                <h1>My Dashboard</h1>
+                <p>Organize your tasks and stay productive.</p>
+            </section>
+
+            <section class="stats">
+                <div class="stat-card">
+                    <h3>Total Tasks</h3>
+                    <p id="totalTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Completed</h3>
+                    <p id="completedTasks">0</p>
+                </div>
+
+                <div class="stat-card">
+                    <h3>Pending</h3>
+                    <p id="pendingTasks">0</p>
+                </div>
+            </section>
+
+            <section class="task-section">
+                <h2>My Tasks</h2>
+
+                <div class="task-input">
+                    <input
+                        type="text"
+                        id="taskInput"
+                        placeholder="What do you need to do?"
+                    >
+                    <button id="addBtn">Add Task</button>
+                </div>
+
+                <ul id="taskList"></ul>
+
+                <p id="taskCount">0 tasks remaining</p>
+            </section>
+
+        </main>
+    </div>
+
+    <script src="js/auth.js"></script>
+    <script src="js/script.js"></script>
+</body>
+</html>
